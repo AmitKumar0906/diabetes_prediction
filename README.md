@@ -25,6 +25,8 @@ Age
 📊 Dataset
 Dataset used: Diabetes Dataset
 Contains medical predictor variables and outcome (0 or 1)
+
+
 🏗️ Project Structure
 📁 Diabetes-Prediction-App
 │── app.py                # Flask application
