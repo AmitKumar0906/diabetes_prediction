@@ -26,7 +26,7 @@ Age
 Dataset used: Diabetes Dataset
 Contains medical predictor variables and outcome (0 or 1)
 
-
+```
 🏗️ Project Structure
 📁 Diabetes-Prediction-App
 │── app.py                # Flask application
@@ -40,3 +40,4 @@ Contains medical predictor variables and outcome (0 or 1)
 │     └── css/
 │           └── style.css
 │── diabetes.ipynb       # Notebook (experiments)
+```
